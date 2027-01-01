@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "version": 2027010112,
+ "createdAt": "2027-01-01T12:55:18Z",
+ "expiresAt": "2027-03-02T12:55:18Z",
+ "lists": [
+  {
+   "id": "core",
+   "category": "core",
+   "priority": 40,
+   "ruleCount": 2230,
+   "file": "core.json",
+   "sha256": "286c2c8ee98ed49555d2bfa571dc7449b2975943d3c62ce85546dcbfd0f7aa4e",
+   "bytes": 529421
+  },
+  {
+   "id": "ads",
+   "category": "ads",
+   "priority": 30,
+   "ruleCount": 68592,
+   "file": "ads.json",
+   "sha256": "e9bdc1d61269e0171b5b100670225203e67d7bfb06fc4492e831c23b9a966482",
+   "bytes": 9560401
+  },
+  {
+   "id": "privacy",
+   "category": "privacy",
+   "priority": 20,
+   "ruleCount": 58579,
+   "file": "privacy.json",
+   "sha256": "71a4fdf1d74f81cd9e42a81f5bc70142b6f8a4c4752c2d8916d5bad7b7a63b1b",
+   "bytes": 10752875
+  },
+  {
+   "id": "cosmetic-generic",
+   "category": "cosmetic",
+   "priority": 10,
+   "ruleCount": 481,
+   "file": "cosmetic-generic.json",
+   "sha256": "b8380a45466fbb2d8b11c2aabc9a22e8fc4ee3a6790681c8c6e18d24fa08b079",
+   "bytes": 275353
+  },
+  {
+   "id": "cosmetic-sites",
+   "category": "cosmetic",
+   "priority": 11,
+   "ruleCount": 5412,
+   "file": "cosmetic-sites.json",
+   "sha256": "b4ff74bf8ba724a9113ad27072265a61ae5ff8a6bd4d80cf1a5699f8a5c9b815",
+   "bytes": 936397
+  }
+ ],
+ "data": [
+  {
+   "id": "ad-hosts",
+   "file": "ad-hosts.txt",
+   "sha256": "300213ef364b06dbac162ad985296d8d38ec9faa2b77e39186e0758a5da979ff",
+   "bytes": 1071271
+  },
+  {
+   "id": "site-fixes",
+   "file": "site-fixes.json",
+   "sha256": "586cf2b94921a7bce44757d439f0a7c4e61d6320da43547a235f56b47f076fa0",
+   "bytes": 719
+  }
+ ],
+ "notices": "Derived from EasyList and EasyPrivacy (https://easylist.to), dual licensed under GPLv3 and CC BY-SA 3.0."
+}
